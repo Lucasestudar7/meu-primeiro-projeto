@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[]) {
+char nome[50];
+double numero1;
+double numero2;
+double resulado;
+
+printf("digite o nome do aluno:");
+fgets( nome, 50, stdin);
+printf("digite o 1 valor: ")
+scanf("%lf", &numero1);
+printf("digite o 2 valor: ");
+scanf("%lf", &numero2); 
+
+resultado = numero1 + numero2;
+
+printf("o nome informado e:%s /n",nome);
+printf("o numero informado e:%lf/n", numero1);
+printf("o 2 o numero informado e:%lf/n", numero2);
+printf("o resultado e%lf/n", resultado);
+if(resultado >= 20){
+ printf("valor informado dentro do parametroinformado");
+ }
+ else{
+ printf("valor informado fora do parametro informado");
+ }
+ return 0;
+ }
